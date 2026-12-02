@@ -10,6 +10,7 @@ zip-to-point lookups.
 | `us-counties.csv` | 3,232 | One row per 2020 county: internal point, land area, state |
 | `us-counties-2020-5m.geojson` | 3,234 | County boundaries (Census cartographic boundary file, 1:5,000,000) |
 | `us-counties-2020-5m.topojson` | 3,234 | The same boundaries as TopoJSON (object `counties`) |
+| `us-counties-2020-5m-map.geojson` | 3,234 | The same boundaries with `fillOpacity` 0.95 on every feature, for the Azure Map reference layer (it draws data-bound shapes at 50% unless the file says otherwise) |
 
 `us-zip-codes.csv` columns: `Zip, Latitude, Longitude, CountyFIPS, County, StateFIPS, StateAbbr, State, CountyState,
 CountyLandShare, LandSqMi`. `CountyState` (e.g. `Westchester County, NY`) is the key shared by all four files. Keep
